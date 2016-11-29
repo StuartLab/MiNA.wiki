@@ -27,14 +27,41 @@ MiNA was produced for use in [ImageJ](https://imagej.nih.gov/ij/index.html) and 
 #Installing the Software
 1. Download and install FIJI according to the documentation on the software web page.  
 2. Download the MiNA Single Image or Batch Analysis macros.  
-3. Install the macro tool by opening FIJI, then _clicking Plugins -> Macros -> Install_. Select the appropriate downloaded file (either MiNA Single Image.ijm or MiNA Batch Analysis.ijm) and click OK to proceed. A new icon will appear in the toolbar if it successfully installs as shown below in figure 1. 
+3. Install the macro tool by opening FIJI, then _clicking Plugins -> Macros -> Install_. Select the appropriate downloaded file (either MiNA Single Image.ijm or MiNA Batch Analysis.ijm) and click OK to proceed. A new icon will appear in the toolbar if it successfully installs as shown below in figure 1.  
+![Figure 1](https://github.com/ScienceToolkit/MiNA/blob/master/Documentation%20Images/F1.png)
 
 #About the Macros
+The macro tools operate to summarize the morphological characteristics of the mitochondrial material using a morphological skeleton and binary image. The morphological skeleton is a copy of the image after it has been converted to a binary (black and white only) and thinned such that the structures are represented by lines 1 pixel wide. A summative flowchart depicting how the plugin operates is shown in figure 2.  
+![Figure 2](https://github.com/ScienceToolkit/MiNA/blob/master/Documentation%20Images/F2.png)
+
 ##Terminology Used
-The macro tools operate to summarize the morphological characteristics of the mitochondrial material using
+Nomenclature used to describe the morphological properties of the mitochondrial networks is adopted and modified from Leonard *et al* (2015). The terms used and their definitions are as follows:  
+* **Individual** - a mitochondrial feature that does not contain any branch pixels in its representation. This category would include puncta, rods, and large/round mitochondria. 
+* **Network** - a mitochondrial feature containing at least one branch pixel in its representation.
+* **Branch** - 
+
+##Output Parameters
+
+##Optional Preprocessing
+
+#Usage
+
+##MiNA Single Image
+
+##MiNA Batch Analysis
+
+#Limitations
 
 #Bibliography
-Nikolaisen, J. et al., 2014. Automated quantification and integrative analysis of 2D and 3D mitochondrial shape and network properties. PLoS ONE, 9(7), pp.1–16.
+Arganda-Carreras, I., 2016. AnalyzeSkeleton. ImageJ. Available at: http://imagej.net/AnalyzeSkeleton.  
+
+Leonard, A.P. et al., 2015. Quantitative analysis of mitochondrial morphology and membrane potential in living cells using high-content imaging, machine learning, and morphological binning. Biochimica et Biophysica Acta - Molecular Cell Research, 1853(2), pp.348–360. Available at: http://dx.doi.org/10.1016/j.bbamcr.2014.11.002.  
+
+Nikolaisen, J. et al., 2014. Automated quantification and integrative analysis of 2D and 3D mitochondrial shape and network properties. PLoS ONE, 9(7), pp.1–16.  
+
+Saalfeld, S., 2010. Enhance Local Contrast (CLAHE). ImageJ. Available at: http://imagej.net/Enhance_Local_Contrast_(CLAHE).
+
+
 
 
 

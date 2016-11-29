@@ -2,8 +2,15 @@
 1. [Introduction](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#introduction)  
 2. [System Requirements](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#system-requirements)  
 3. [Installing the Software](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#installing-the-software)  
-4. [Overview of Mitochondrial Network Analysis with MiNA](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#overview-of-mitochondrial-network-analysis-with-mina)  
-4.1. no
+4.[About the Macros](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#about-the-macros)  
+4.1. [Terminology Used](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#terminology-used)  
+4.2. [Output Parameters](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#output-parameters)  
+4.3. [Optional Preprocessing](https://github.com/ScienceToolkit/MiNA/MiNA-Project-Documentation#wiki/optional-preprocessing)  
+5. [Macro Usage](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#macro-usage)  
+5.1. [MiNA Single Image](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#mina-single-image)  
+5.2. [MiNA Batch Analysis](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#mina-batch-analysis)  
+6. [Limitations](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#limitations)  
+7. [Bibliography](https://github.com/ScienceToolkit/MiNA/wiki/MiNA-Project-Documentation#bibliography)  
 
 #Introduction
 The Mitochondrial Network Analysis (MiNA) macro tools were developed for ImageJ to provide biologists studying mitochondrial network morphology and dynamics with a simple, effective method of quantifying mitochondrial network morphology in images of cultured adherent animal cells. Mitochondrial network morphology is a dynamic characteristic of cells that is related to the efficiency of oxidative phosphorylation, cell cycle phase, apoptotic cell death, and other important aspects of normal and aberrant cell physiology. MiNA is based on a foundation of analytical techniques that have been developed by  various authors.  The work is largely inspired by previous work conducted by Nikolaisen _et al_ (2014).
@@ -22,7 +29,7 @@ MiNA was produced for use in [ImageJ](https://imagej.nih.gov/ij/index.html) and 
 2. Download the MiNA Single Image or Batch Analysis macros.  
 3. Install the macro tool by opening FIJI, then _clicking Plugins -> Macros -> Install_. Select the appropriate downloaded file (either MiNA Single Image.ijm or MiNA Batch Analysis.ijm) and click OK to proceed. A new icon will appear in the toolbar if it successfully installs as shown below in figure 1. 
 
-#Overview of Mitochondrial Network Analysis with MiNA
+#About the Macros
 ##Terminology Used
 The macro tools operate to summarize the morphological characteristics of the mitochondrial material using
 

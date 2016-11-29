@@ -6,4 +6,16 @@ MiNA uses existing ImageJ plugins and additional processing to provide a rapid m
 
 #System Requirements
 ---
-MiNA was produced for use in [ImageJ](https://imagej.nih.gov/ij/index.html) and [FIJI](https://fiji.sc/) software platforms. If using FIJI, all necessary plugins are present for using the tool and MiNA may simply be installed and used. Both of these image processing packages will run on Windows, Mac OS, and Linux operating systems. 
+MiNA was produced for use in [ImageJ](https://imagej.nih.gov/ij/index.html) and [FIJI](https://fiji.sc/) software platforms. If using FIJI, all necessary plugins are present for using the tool and MiNA may simply be installed and used. Both of these image processing packages will run on Windows, Mac OS, and Linux operating systems. For use with ImageJ, additional plugins are required and are listed below.  
+
+1. [AnalyzeSkeleton - 	Ignacio Arganda-Carreras](http://imagej.net/AnalyzeSkeleton)  
+2. [Bio-Formats - Open Microscopy Environment](http://imagej.net/Bio-Formats)  
+3. [Enhance Local Contrast (CLAHE) - Stephen Saalfeld](http://imagej.net/Enhance_Local_Contrast_(CLAHE))  
+
+#Installing the Software
+---
+1. Download and install FIJI according to the documentation on the software webpage.  
+2. Download the MiNA Single Image or Batch Analysis macros.  
+3. Install the macro tool by opening FIJI, then _clicking Plugins -> Macros -> Install_. Select the appropriate downloaded file (either MiNA Single Image.ijm or MiNA Batch Analysis.ijm) and click OK to proceed. A new icon will appear in the toolbar if it successfully installs as shown below in figure 1.  
+
+
